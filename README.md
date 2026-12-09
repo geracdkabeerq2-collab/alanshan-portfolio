@@ -25,11 +25,16 @@ web/
     └── footprint.jpg # 足迹地图（暂未在页面中使用，留作备用）
 ```
 
-## 部署现状
+## 部署现状（双地址）
 
-- **正式地址**：WorkBuddy 托管（内置发布），带 sharecode，资源请求需要带上它
-- GitHub 仓库 `alanshan-portfolio` 已转为**私有**，Pages 随之关闭，`geracdkabeerq2-collab.github.io/alanshan-portfolio` 不再可访问
-- 本地 `web/` 仍是完整源码，换任何静态托管都能直接传
+| 用途 | 地址 |
+|---|---|
+| **主地址**（印在 PDF 二维码里） | https://alanshan-portfolio.app.workbuddy.host/?sharecode=NIWO6WZLAM |
+| **备用地址**（GitHub Pages） | https://geracdkabeerq2-collab.github.io/alanshan-portfolio/ |
+
+- 主地址带 sharecode，复制时必须完整；冷启动约 30 秒—1 分钟
+- 备用地址是干净路径，无冷启动；仓库公开，源码可查
+- 两处内容同源，改完 `web/` 需要分别更新：GitHub `git push`，主站重新部署一次
 
 ## 部署之后
 
