@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>成文聪 · 阿尔山研学体验官报名</title>
+<meta name="description" content="童话阿尔山 · 青春走边关｜大学生研学体验官报名作品集">
+<meta property="og:title" content="成文聪 · 阿尔山研学体验官报名">
+<meta property="og:description" content="我想去阿尔山，为一场雪。">
+<meta property="og:type" content="profile">
+<meta name="robots" content="noindex,nofollow">
+<style>
+:root{
+  --ink:#111820; --muted:#5c6876; --line:#e5eaf0; --bg:#f8f9fb;
+  --accent:#1f5f9e; --accent-soft:#eaf2fa; --white:#fff;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:system-ui,-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  color:var(--ink); background:var(--bg); line-height:1.78;
+  font-size:17px; -webkit-font-smoothing:antialiased;
+}
+.wrap{max-width:760px;margin:0 auto;padding:0 24px}
+img{max-width:100%;display:block}
+
+/* ---------- concept film ---------- */
+.film-block{padding-top:0}
+.player{position:relative;border-radius:14px;overflow:hidden;background:#0c141e;line-height:0}
+.player video{width:100%;aspect-ratio:16/9;object-fit:cover;display:block}
+.badge{
+  position:absolute;top:14px;left:14px;z-index:2;
+  font-size:11.5px;letter-spacing:.08em;color:#e8eef6;
+  background:rgba(8,16,26,.55);border:1px solid rgba(255,255,255,.2);
+  padding:4px 10px;border-radius:999px;backdrop-filter:blur(6px);
+}
+.player .line{
+  position:absolute;left:18px;bottom:16px;z-index:2;
+  color:#fff;font-size:17px;letter-spacing:.04em;line-height:1.5;
+  text-shadow:0 1px 12px rgba(0,0,0,.6);
+}
+.note{margin-top:14px;font-size:13.5px;color:var(--muted);line-height:1.7}
+
+/* ---------- hero ---------- */
+.hero{
+  background:
+    radial-gradient(120% 90% at 20% 0%, #1b3350 0%, transparent 60%),
+    linear-gradient(180deg,#0c141e 0%,#101c2a 100%);
+  color:#fff; padding:64px 0 56px;
+}
+.hero .wrap{display:flex;gap:26px;align-items:center;flex-wrap:wrap}
+.hero .wrap>div:last-child{flex:1 1 260px;min-width:0}
+.portrait{
+  width:104px;height:104px;border-radius:50%;object-fit:cover;object-position:50% 22%;
+  border:2px solid rgba(255,255,255,.28);flex:0 0 auto;
+}
+.hero h1{font-size:34px;letter-spacing:.06em;font-weight:600;line-height:1.2}
+.hero .tagline{margin-top:10px;font-size:19px;color:#cfe0f1;letter-spacing:.02em}
+.hero .meta{margin-top:8px;font-size:14.5px;color:#8fa3b8;letter-spacing:.02em}
+
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px;list-style:none}
+.chips li{
+  font-size:13px;padding:5px 12px;border-radius:999px;
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);
+  color:#dbe7f3;letter-spacing:.02em;
+}
+
+/* ---------- section ---------- */
+section{padding:64px 0;border-bottom:1px solid var(--line)}
+section:last-of-type{border-bottom:0}
+.sec-head{display:flex;align-items:baseline;gap:14px;margin-bottom:26px}
+.num{
+  font-size:13px;font-weight:600;color:var(--accent);letter-spacing:.14em;
+  font-variant-numeric:tabular-nums;
+}
+.sec-head h2{font-size:24px;font-weight:600;letter-spacing:.04em}
+.lead{color:var(--muted);font-size:16.5px}
+
+blockquote{
+  margin:26px 0 0;padding-left:20px;border-left:3px solid var(--accent);
+  color:#2b3542;font-size:17.5px;line-height:1.9;
+}
+blockquote p+p{margin-top:14px}
+
+/* ---------- films ---------- */
+.film{
+  background:var(--white);border:1px solid var(--line);border-radius:14px;
+  padding:26px 26px 24px;margin-bottom:18px;
+}
+.film h3{font-size:19px;font-weight:600;letter-spacing:.02em}
+.film .spec{
+  margin-top:6px;font-size:13.5px;color:var(--muted);letter-spacing:.02em;
+}
+.film dl{margin-top:16px;display:grid;grid-template-columns:56px 1fr;gap:8px 14px}
+.film dt{font-size:13.5px;color:var(--accent);font-weight:600;letter-spacing:.04em}
+.film dd{font-size:16px;line-height:1.75}
+.beats{color:#2b3542}
+
+/* ---------- trail ---------- */
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.grid figure{position:relative;border-radius:10px;overflow:hidden;background:#dde3ea}
+.grid img{width:100%;height:100%;object-fit:cover;aspect-ratio:1/1;transition:transform .4s}
+.grid figure:hover img{transform:scale(1.03)}
+.grid figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:16px 10px 8px;
+  font-size:12.5px;color:#fff;letter-spacing:.04em;
+  background:linear-gradient(transparent,rgba(0,0,0,.62));
+}
+
+/* ---------- data ---------- */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:26px}
+.stat{background:var(--white);border:1px solid var(--line);border-radius:12px;padding:18px 14px;text-align:center}
+.stat b{display:block;font-size:26px;font-weight:600;color:var(--accent);letter-spacing:.01em;line-height:1.3}
+.stat span{display:block;margin-top:4px;font-size:12.5px;color:var(--muted);letter-spacing:.04em}
+.shot{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fff}
+.shot img{width:100%}
+.shot figcaption{padding:12px 16px;font-size:12.5px;color:var(--muted);border-top:1px solid var(--line)}
+
+/* ---------- contact ---------- */
+.contact-list{list-style:none;display:grid;gap:12px;margin-top:8px}
+.contact-list li{
+  display:flex;gap:14px;align-items:baseline;font-size:16px;
+  padding-bottom:12px;border-bottom:1px dashed var(--line);
+}
+.contact-list .k{width:64px;flex:0 0 auto;color:var(--muted);font-size:13.5px;letter-spacing:.06em}
+a{color:var(--accent);text-decoration:none;border-bottom:1px solid rgba(31,95,158,.28)}
+a:hover{border-bottom-color:var(--accent)}
+
+footer{padding:40px 0 64px;color:var(--muted);font-size:13px;text-align:center;letter-spacing:.03em}
+
+@media (max-width:640px){
+  body{font-size:16.5px}
+  .hero{padding:48px 0 42px}
+  .hero h1{font-size:27px}
+  .hero .tagline{font-size:17px}
+  .portrait{width:78px;height:78px}
+  section{padding:48px 0}
+  .sec-head h2{font-size:21px}
+  .film{padding:22px 20px}
+  .film dl{grid-template-columns:1fr;gap:4px 0}
+  .film dt{margin-top:8px}
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <img class="portrait" src="assets/portrait.jpg" alt="成文聪">
+    <div>
+      <h1>成文聪</h1>
+      <p class="tagline">我想去阿尔山，为一场雪。</p>
+      <p class="meta">华南农业大学珠江学院 · 人文学院 · 汉语言文学 · 本科三年级</p>
+    </div>
+  </div>
+  <div class="wrap">
+    <ul class="chips">
+      <li>普通话二级甲等</li>
+      <li>红十字救护员</li>
+      <li>AIGC 视觉创作</li>
+      <li>徒步四十余城</li>
+      <li>共青团员 · 入党积极分子</li>
+    </ul>
+  </div>
+</header>
+
+<main>
+
+<section class="film-block" id="film">
+  <div class="wrap">
+    <div class="player">
+      <span class="badge">AI 概念片 · 未实地拍摄</span>
+      <video src="assets/concept.mp4" poster="assets/concept-poster.jpg"
+             autoplay muted loop playsinline preload="metadata"></video>
+      <p class="line">零下三十度，水还在流</p>
+    </div>
+    <p class="note">15 秒，三段镜头：不冻河、雾凇、雪夜的木屋。画面由 AI 生成——我还没到过阿尔山，先把想拍的东西做出来，看看长什么样。</p>
+  </div>
+</section>
+
+<section id="why">
+  <div class="wrap">
+    <div class="sec-head"><span class="num">01</span><h2>为什么是阿尔山</h2></div>
+    <blockquote>
+      <p>我在广东长大，去过全国四十余座城市，最北只到过上海和南京，秦岭淮河以北，一次也没去过。不冻河、蓝房子、百里雾凇——这些名字我在视频里看过很多回，画面很美，可总隔着一层屏幕。我想站到那里去，看雪落在一条不冻的河上。</p>
+      <p>兴安盟这三个字，我是先觉得好听，后来才去查的。查过才知道，阿尔山不只有雪：有林海，有温泉，有天池，还有一段边关。这一趟既是研学，也是一次远行。</p>
+    </blockquote>
+  </div>
+</section>
+
+<section id="films">
+  <div class="wrap">
+    <div class="sec-head"><span class="num">02</span><h2>三条待拍的片子</h2></div>
+    <p class="lead">去之前，先把要拍什么想清楚：一条求传播，一条求记录，一条把 AI 用进去。三条都挂 #童话阿尔山青春走边关。</p>
+
+    <article class="film">
+      <h3>《南方人第一次见雪》</h3>
+      <p class="spec">竖屏短视频 · 45—60 秒 · 抖音</p>
+      <dl>
+        <dt>定位</dt><dd>反差是第一人称的，不用演、不煽情。</dd>
+        <dt>分镜</dt><dd class="beats">① 手套落雪特写，画外「这是我第一次见到零下三十度」② 不冻河边，水在流、雪在落，「水没冻，我快冻住了」③ 蓝房子前，讲这栋房子的来历 ④ 泼水成冰，一次成，用慢镜 ⑤ 黑底白字收尾「南方人这辈子该来看一次雪」</dd>
+        <dt>看点</dt><dd>前 3 秒落雪特写留人，中段那句「水没冻，我快冻住了」最容易被截出来转发。</dd>
+      </dl>
+    </article>
+
+    <article class="film">
+      <h3>《跟着战士巡一次边》</h3>
+      <p class="spec">9 图图文 · 抖音图文 / 小红书</p>
+      <dl>
+        <dt>定位</dt><dd>只记录，不抒情；靠细节打动人。</dd>
+        <dt>画面</dt><dd class="beats">① 天亮前集合 ② 界碑 ③ 战士的手套与望远镜 ④ 巡逻脚印 ⑤ 国门 ⑥ 哨所里的主题团日 ⑦ 战士的一句话 ⑧ 手放界碑 ⑨ 回程雪原</dd>
+        <dt>分寸</dt><dd>文案 300 字以内，只写看到的事；哨所内部按现场规定拍，不该拍的不拍。</dd>
+      </dl>
+    </article>
+
+    <article class="film">
+      <h3>《水还在流》</h3>
+      <p class="spec">30 秒概念短片 · 实拍 + AI 补画面</p>
+      <dl>
+        <dt>定位</dt><dd>做一条能代表这次活动的形象片，不追流量，追质感。</dd>
+        <dt>分镜</dt><dd class="beats">雾凇特写（实拍）→ 雾凇生长延时（AI 补）→ 不冻河（实拍）→ 河面水汽变化（AI 补）→ 字幕「零下三十度，水还在流」</dd>
+        <dt>看点</dt><dd>实拍打底、AI 补细节这套模板，换一个季节、换一条线路还能再用。</dd>
+      </dl>
+    </article>
+  </div>
+</section>
+
+<section id="trail">
+  <div class="wrap">
+    <div class="sec-head"><span class="num">03</span><h2>走过的路</h2></div>
+    <p class="lead">以下是徒步途中实拍。走过香港麦理浩径精华线、深圳东西涌、永州云冰山，反穿过惠州大南山。</p>
+    <div class="grid">
+      <figure><img src="assets/trail-01.jpg" alt="麦理浩径" loading="lazy"><figcaption>麦理浩径</figcaption></figure>
+      <figure><img src="assets/trail-02.jpg" alt="深圳东西涌" loading="lazy"><figcaption>深圳东西涌</figcaption></figure>
+      <figure><img src="assets/trail-03.jpg" alt="永州云冰山" loading="lazy"><figcaption>永州云冰山</figcaption></figure>
+      <figure><img src="assets/trail-04.jpg" alt="反穿惠州大南山" loading="lazy"><figcaption>反穿惠州大南山</figcaption></figure>
+      <figure><img src="assets/trail-05.jpg" alt="清远梅子坪" loading="lazy"><figcaption>清远梅子坪</figcaption></figure>
+      <figure><img src="assets/trail-06.jpg" alt="郴州金仙寨" loading="lazy"><figcaption>郴州金仙寨</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="data">
+  <div class="wrap">
+    <div class="sec-head"><span class="num">04</span><h2>账号与数据</h2></div>
+    <div class="stats">
+      <div class="stat"><b>71</b><span>条作品</span></div>
+      <div class="stat"><b>约 50 万</b><span>累计播放</span></div>
+      <div class="stat"><b>12.9 万</b><span>单条最高</span></div>
+      <div class="stat"><b>40</b><span>城足迹</span></div>
+    </div>
+    <figure class="shot">
+      <img src="assets/douyin.jpg" alt="抖音主页截图" loading="lazy">
+      <figcaption>抖音「吃晚餐先生」· 作品 71 条 · 置顶单条 12.9 万播放</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="sec-head"><span class="num">05</span><h2>联系</h2></div>
+    <ul class="contact-list">
+      <li><span class="k">邮箱</span><a href="mailto:gp0060819@163.com">gp0060819@163.com</a></li>
+      <li><span class="k">微信</span><span>ACx330echo</span></li>
+      <li><span class="k">抖音</span><span>21360166043（吃晚餐先生）</span></li>
+    </ul>
+  </div>
+</section>
+
+</main>
+
+<footer>本页为报名材料的线上版，完整材料（基本信息 · 自述 · 能力佐证 · 身体情况）见 PDF 附件。</footer>
+
+</body>
+</html>

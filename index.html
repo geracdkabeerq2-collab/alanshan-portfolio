@@ -1,0 +1,849 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>成文聪 · 阿尔山研学体验官报名｜我想去阿尔山，为一场雪</title>
+<meta name="description" content="47.18°N 内蒙古兴安盟。成文聪，20 岁，汉语言文学大三——一条 AI 概念片、六个坐标、三条待拍的片子，和走过的四十余座城。">
+<meta name="theme-color" content="#060b12">
+<meta property="og:title" content="我想去阿尔山，为一场雪。｜成文聪 · 研学体验官报名">
+<meta property="og:description" content="47.18°N 的另一种冬天：不冻河、百里雾凇长廊、雪村的灯，和一段边关。">
+<meta property="og:type" content="profile">
+<meta name="robots" content="noindex">
+<script>document.documentElement.className += ' js';</script>
+<style>
+:root{
+  --bg:#060b12;
+  --bg-2:#0d1a2b;
+  --glass:rgba(255,255,255,.032);
+  --glass-2:rgba(255,255,255,.055);
+  --line:rgba(255,255,255,.08);
+  --line-2:rgba(255,255,255,.16);
+  --ink:#eaf3fa;
+  --body:#b9cada;
+  --mute:#8ba3b7;
+  --faint:#7c92a6;
+  --cyan:#58c8f0;
+  --cyan-soft:rgba(88,200,240,.12);
+  --amber:#e8a24a;
+  --font:system-ui,-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  --mono:ui-monospace,"SFMono-Regular","SF Mono",Menlo,Consolas,"Liberation Mono",monospace;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{
+  font-family:var(--font);
+  background:var(--bg);
+  color:var(--body);
+  font-size:16px;line-height:1.9;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+img,video{max-width:100%}
+img{display:block}
+a{color:#9fe0f7;text-decoration:none;border-bottom:1px solid rgba(88,200,240,.35);transition:color .2s,border-color .2s}
+a:hover{color:#d3f2ff;border-bottom-color:var(--cyan)}
+:focus-visible{outline:2px solid var(--cyan);outline-offset:3px;border-radius:2px}
+::selection{background:rgba(88,200,240,.28);color:#fff}
+
+/* ---------- fixed atmosphere ---------- */
+.sky{
+  position:fixed;inset:0;z-index:0;pointer-events:none;
+  background:
+    radial-gradient(78% 55% at 78% -8%, rgba(88,200,240,.16) 0%, transparent 62%),
+    radial-gradient(60% 45% at 6% 42%, rgba(38,86,132,.30) 0%, transparent 70%),
+    linear-gradient(180deg,#060b12 0%,#0a1421 46%,#0d1a2b 74%,#060b12 100%);
+}
+.grid-bg{
+  position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.55;
+  background-image:
+    linear-gradient(90deg,rgba(255,255,255,.06) 1px,transparent 1px),
+    linear-gradient(0deg,rgba(255,255,255,.06) 1px,transparent 1px);
+  background-size:88px 88px;background-position:50% 0;
+  -webkit-mask-image:radial-gradient(120% 90% at 50% 0%,#000 40%,rgba(0,0,0,.45) 100%);
+  mask-image:radial-gradient(120% 90% at 50% 0%,#000 40%,rgba(0,0,0,.45) 100%);
+}
+#snow{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none;opacity:.6}
+
+/* ---------- reading progress ---------- */
+.prog{position:fixed;left:0;top:0;right:0;height:1px;z-index:60;background:rgba(255,255,255,.07)}
+.prog i{display:block;height:100%;width:100%;transform:scaleX(0);transform-origin:0 50%;
+  background:linear-gradient(90deg,#3aa7cf,#8fe6ff 70%,#d3f6ff)}
+
+/* ---------- shell ---------- */
+.page{position:relative;z-index:1}
+.wrap{max-width:860px;margin:0 auto;padding-left:clamp(20px,5vw,40px);padding-right:clamp(20px,5vw,40px)}
+.mono{font-family:var(--mono);font-variant-numeric:tabular-nums}
+
+/* ---------- hero ---------- */
+.hero{position:relative;padding:clamp(30px,6vw,56px) 0 clamp(44px,7vw,74px);overflow:hidden}
+.hero::before{
+  content:"";position:absolute;inset:auto 0 0 0;height:1px;
+  background:linear-gradient(90deg,transparent,rgba(88,200,240,.35),transparent);
+}
+.coord{
+  display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;
+  font-size:10.5px;letter-spacing:.2em;color:#84bcd4;text-transform:uppercase;
+}
+.coord .dot{width:5px;height:5px;border-radius:50%;background:var(--cyan);box-shadow:0 0 0 3px rgba(88,200,240,.15);flex:0 0 auto}
+.coord .sep{color:#4b6a80;letter-spacing:0}
+
+.kicker{
+  display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 12px;
+  font-size:11px;letter-spacing:.18em;color:#9fb6c9;
+}
+.kicker b{font-weight:400;letter-spacing:.18em;color:#cfe3f0}
+.kicker .sub{padding-left:12px;border-left:1px solid rgba(255,255,255,.16);color:#7f96aa}
+
+h1{
+  margin-top:clamp(24px,5vw,36px);
+  font-size:clamp(31px,8vw,50px);
+  font-weight:600;line-height:1.36;letter-spacing:.05em;color:var(--ink);
+}
+h1 em{font-style:normal;color:var(--cyan);position:relative}
+h1 em::after{
+  content:"";position:absolute;left:0;right:0;bottom:.04em;height:1px;
+  background:linear-gradient(90deg,var(--cyan),rgba(88,200,240,0));
+}
+
+.lede{
+  margin-top:clamp(18px,3.6vw,26px);max-width:32em;
+  font-size:clamp(15px,3.7vw,16.5px);line-height:2;color:#adc1d2;
+}
+.lede b{font-weight:400;color:#dbe9f4}
+
+.identity{
+  display:flex;align-items:center;gap:14px;margin-top:clamp(26px,5vw,36px);
+  padding-top:clamp(20px,3.6vw,26px);border-top:1px solid var(--line);
+}
+.portrait{
+  width:56px;height:56px;border-radius:50%;object-fit:cover;object-position:50% 16%;
+  border:1px solid rgba(88,200,240,.35);flex:0 0 auto;background:#111c27;
+  filter:saturate(.9) brightness(.98);
+}
+.identity strong{display:block;font-size:15.5px;font-weight:600;letter-spacing:.16em;color:var(--ink)}
+.identity span{display:block;margin-top:1px;font-size:12px;line-height:1.7;color:var(--mute)}
+
+.tel{
+  display:grid;grid-template-columns:repeat(2,1fr);gap:1px;
+  margin-top:20px;border:1px solid var(--line);border-radius:6px;overflow:hidden;
+  background:var(--line);list-style:none;
+}
+.tel li{background:rgba(10,20,32,.55);padding:10px 12px;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.tel .k{font-size:9.5px;letter-spacing:.2em;color:#6f889c;text-transform:uppercase;font-family:var(--mono);display:block}
+.tel .v{font-size:13px;letter-spacing:.02em;color:#cfdeeb;margin-top:2px;line-height:1.5}
+
+.big-num{
+  position:absolute;right:-.06em;top:2.1em;z-index:-1;
+  font-family:var(--mono);font-size:clamp(120px,32vw,240px);line-height:.8;
+  letter-spacing:-.04em;color:rgba(88,200,240,.055);pointer-events:none;user-select:none;
+}
+
+/* ---------- section ---------- */
+.section{padding:clamp(54px,7.6vw,86px) 0;border-top:1px solid var(--line);scroll-margin-top:24px}
+.sec-head{display:flex;align-items:stretch;gap:14px;margin-bottom:clamp(20px,3.4vw,28px)}
+.sec-no{
+  writing-mode:vertical-rl;text-orientation:mixed;
+  font-family:var(--mono);font-size:9.5px;letter-spacing:.34em;color:var(--cyan);
+  opacity:.85;padding-top:2px;
+}
+.sec-title h2{font-size:clamp(17px,3.9vw,20px);font-weight:500;letter-spacing:.16em;color:var(--ink);line-height:1.5}
+.sec-en{font-family:var(--mono);font-size:9px;letter-spacing:.24em;color:#5d7488;margin-top:5px;text-transform:uppercase}
+h3{color:#e6f1fa;font-weight:600;letter-spacing:.04em}
+.lead{margin-bottom:22px;font-size:15px;line-height:1.95;color:var(--mute)}
+
+/* ---------- 01 film ---------- */
+.player{
+  position:relative;aspect-ratio:16/9;border-radius:12px;overflow:hidden;
+  border:1px solid var(--line-2);background:#08121c;
+  box-shadow:0 24px 60px -40px #000;
+}
+.player video{width:100%;height:100%;object-fit:cover;display:block;background:#08121c}
+.badge{
+  position:absolute;top:10px;right:10px;z-index:2;
+  display:inline-flex;align-items:center;gap:6px;
+  font-size:10px;letter-spacing:.08em;line-height:1.4;
+  color:#ffe6d9;background:rgba(6,11,18,.8);
+  border:1px solid rgba(232,162,74,.45);padding:4px 9px;border-radius:2px;
+}
+.badge::before{content:"";width:5px;height:5px;border-radius:50%;background:var(--amber)}
+.play{
+  position:absolute;right:10px;bottom:10px;z-index:2;width:34px;height:34px;border-radius:50%;
+  display:grid;place-items:center;background:rgba(6,11,18,.6);
+  border:1px solid rgba(255,255,255,.28);color:#fff;cursor:pointer;
+  -webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px);
+}
+.play svg{width:12px;height:12px;fill:currentColor}
+.film-meta{
+  display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 18px;
+  margin-top:11px;font-size:10.5px;letter-spacing:.08em;color:#6f889c;
+  font-family:var(--mono);font-variant-numeric:tabular-nums;
+}
+.film-meta b{font-weight:400;color:#a9c6d6}
+.film-note{margin-top:16px;font-size:15px;line-height:1.95;color:var(--body);max-width:60ch}
+.film-note strong{font-weight:500;color:var(--ink)}
+
+/* ---------- 02 why ---------- */
+.prose p+p{margin-top:16px}
+.prose p{font-size:clamp(15px,3.6vw,16px);line-height:2;color:var(--body)}
+.pull{
+  margin-top:28px;padding:6px 0 6px 16px;border-left:1px solid rgba(88,200,240,.55);
+  color:var(--ink);font-size:clamp(16px,3.8vw,17.5px);line-height:1.9;letter-spacing:.02em;
+}
+
+/* ---------- 03 places ---------- */
+.places{display:grid;gap:10px}
+.loc{
+  position:relative;padding:18px 18px 17px;border-radius:10px;
+  border:1px solid var(--line);background:var(--glass);
+  -webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);
+  transition:transform .28s cubic-bezier(.2,.7,.2,1),border-color .28s,background .28s;
+}
+.loc-top{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:8px}
+.loc-id{font-family:var(--mono);font-size:10px;letter-spacing:.16em;color:var(--cyan)}
+.loc-type{font-family:var(--mono);font-size:9.5px;letter-spacing:.22em;color:#6f889c;
+  border:1px solid var(--line);border-radius:2px;padding:1px 6px}
+.loc h3{font-size:16px;line-height:1.5}
+.loc p.desc{margin-top:6px;font-size:14px;line-height:1.85;color:#a9bfd0}
+.loc p.why{
+  margin-top:10px;padding-top:10px;border-top:1px dashed rgba(255,255,255,.09);
+  font-size:13px;line-height:1.8;color:#93b0c2;
+}
+.loc p.why span{
+  display:block;font-family:var(--mono);font-size:9px;letter-spacing:.2em;
+  color:#5f7f94;text-transform:uppercase;margin-bottom:3px;
+}
+.loc--warm{border-color:rgba(232,162,74,.2);background:rgba(232,162,74,.045)}
+.loc--warm .loc-id{color:var(--amber)}
+.loc--warm h3{color:#ffe0b8}
+
+/* ---------- 04 plan ---------- */
+.card{
+  display:grid;grid-template-columns:32px 1fr;gap:0 12px;
+  padding:20px 0;border-top:1px solid var(--line);
+}
+.card:first-of-type{border-top:0;padding-top:0}
+.card-no{font-family:var(--mono);font-size:10.5px;color:var(--cyan);letter-spacing:.12em;padding-top:4px}
+.card h3{font-size:clamp(16px,3.9vw,17.5px);line-height:1.55}
+.spec{display:flex;flex-wrap:wrap;align-items:center;gap:5px 9px;margin-top:7px;font-size:11.5px;letter-spacing:.04em;color:#7f9aae}
+.spec .dot{color:#47606f}
+.tag{
+  font-family:var(--mono);font-size:9.5px;letter-spacing:.12em;padding:2px 6px;border-radius:2px;
+  color:#a7e5fb;background:var(--cyan-soft);border:1px solid rgba(88,200,240,.28);white-space:nowrap;
+}
+.beats{margin-top:10px;font-size:14.5px;line-height:1.9;color:#b3c7d8}
+.beats i{font-style:normal;color:#5b7d90;padding:0 3px}
+
+/* ---------- 05 gallery ---------- */
+.gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
+.gallery figure{position:relative;margin:0;border-radius:6px;overflow:hidden;background:#0b1520;border:1px solid rgba(255,255,255,.06)}
+.gallery img{width:100%;height:100%;aspect-ratio:1/1;object-fit:cover;filter:saturate(.92) contrast(1.03)}
+.gallery figcaption{
+  position:absolute;left:0;right:0;bottom:0;
+  padding:20px 8px 7px;font-size:11px;line-height:1.5;letter-spacing:.06em;color:#eff7fc;
+  background:linear-gradient(to top,rgba(4,9,14,.9),rgba(4,9,14,.3) 58%,transparent);
+}
+.routes{margin-top:22px;display:grid;gap:16px}
+.routes b{display:block;font-family:var(--mono);font-size:9px;font-weight:400;letter-spacing:.2em;color:#6f889c;text-transform:uppercase;margin-bottom:5px}
+.routes span{font-size:13.5px;line-height:1.95;color:#a9bfd0}
+
+/* ---------- 06 data ---------- */
+.stats{
+  display:grid;grid-template-columns:repeat(2,1fr);gap:1px;
+  background:var(--line);border:1px solid var(--line);border-radius:10px;overflow:hidden;
+}
+.stat{background:rgba(10,20,32,.5);padding:16px;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.stat b{
+  display:block;font-family:var(--mono);font-variant-numeric:tabular-nums;
+  font-size:clamp(23px,5.6vw,29px);font-weight:500;line-height:1.3;color:var(--ink);letter-spacing:-.01em;
+}
+.stat b s{text-decoration:none;font-size:.46em;font-weight:400;color:#8ba3b7;margin-left:3px;letter-spacing:0}
+.stat span{display:block;margin-top:3px;font-size:10px;letter-spacing:.14em;color:#7c92a6;text-transform:uppercase;font-family:var(--mono)}
+.shot{margin-top:14px;position:relative;border-radius:10px;overflow:hidden;border:1px solid var(--line);background:#091420}
+.shot img{width:100%;height:auto;filter:saturate(.9) contrast(1.02)}
+.shot::after{content:"";position:absolute;left:0;right:0;bottom:30px;height:30px;
+  background:linear-gradient(to top,#091420,transparent);pointer-events:none}
+.shot figcaption{
+  position:relative;z-index:1;padding:9px 13px;background:#091420;border-top:1px solid var(--line);
+  font-size:10.5px;line-height:1.7;letter-spacing:.06em;color:#7f97ab;font-family:var(--mono);
+}
+
+/* ---------- 07 contact ---------- */
+.contact{list-style:none}
+.contact li{
+  display:grid;grid-template-columns:48px 1fr;gap:12px;align-items:baseline;
+  padding:12px 0;border-bottom:1px dashed rgba(255,255,255,.09);font-size:14.5px;
+}
+.contact li:first-child{padding-top:0}
+.contact li:last-child{border-bottom:0}
+.contact .k{font-family:var(--mono);font-size:9.5px;letter-spacing:.18em;color:#6f889c}
+.contact a{justify-self:start;display:inline-block;line-height:1.6;padding-bottom:1px;font-family:var(--mono);font-size:14px}
+.privacy{margin-top:18px;font-size:12px;line-height:1.85;color:#7c92a6}
+
+/* ---------- footer ---------- */
+footer{padding:26px 0 54px;border-top:1px solid var(--line);background:linear-gradient(180deg,rgba(6,11,18,0),rgba(4,8,13,.6))}
+footer .row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 24px;font-size:12px;line-height:1.9;color:#7c92a6}
+footer b{font-weight:400;color:#a9bfd0}
+footer a{border-bottom:none;color:#8fcde6}
+footer a:hover{border-bottom:1px solid var(--cyan)}
+
+/* ---------- reveal ---------- */
+html.js .reveal{opacity:0;transform:translateY(14px);transition:opacity .75s ease,transform .75s cubic-bezier(.2,.7,.2,1)}
+html.js .reveal.in{opacity:1;transform:none}
+html.js .reveal.d1{transition-delay:.07s}
+html.js .reveal.d2{transition-delay:.14s}
+html.js .reveal.d3{transition-delay:.21s}
+
+/* ---------- hover (pointer only) ---------- */
+@media (hover:hover) and (pointer:fine){
+  .loc:hover{transform:translateY(-1.5px);border-color:rgba(88,200,240,.42);background:var(--glass-2)}
+  .loc--warm:hover{border-color:rgba(232,162,74,.5)}
+  .gallery figure:hover img{filter:saturate(1) contrast(1.03)}
+}
+
+/* ---------- responsive ---------- */
+@media (max-width:619px){
+  .big-num{top:2.6em;font-size:clamp(110px,36vw,150px);right:-.12em}
+  .shot::before{content:"";position:absolute;top:0;right:0;bottom:30px;width:36px;z-index:2;
+    background:linear-gradient(to left,#091420,rgba(9,20,32,0));pointer-events:none}
+}
+@media (min-width:620px){
+  .tel{grid-template-columns:repeat(4,1fr)}
+  .gallery{grid-template-columns:repeat(3,1fr);gap:10px}
+  .stats{grid-template-columns:repeat(4,1fr)}
+  .places{grid-template-columns:repeat(2,1fr);gap:12px}
+  .contact li{grid-template-columns:64px 1fr}
+}
+@media (min-width:760px){
+  body{font-size:16.5px}
+  .hero{padding-top:72px}
+  .loc{padding:20px 20px 19px}
+  .card{grid-template-columns:40px 1fr;gap:0 16px;padding:24px 0}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  html.js .reveal{opacity:1;transform:none;transition:none}
+  *{transition:none!important;animation:none!important}
+}
+
+/* ---- 2026-12-09 修订：字号放大、效果图、徽章外置 ---- */
+.tel .k{font-size:12px;letter-spacing:.06em;text-transform:none;font-family:inherit;color:#7e94a8;font-weight:500}
+.tel .v{font-size:15px;color:#dbe8f3;margin-top:3px}
+.tel li{padding:11px 13px}
+.stat b{font-size:clamp(28px,7vw,36px)}
+.stat span{margin-top:5px;font-size:13px;letter-spacing:.04em;text-transform:none;font-family:inherit;color:#8ba3b7}
+.stat{padding:18px 16px}
+.loc-fig{width:100%;height:clamp(170px,21vw,250px);object-fit:cover;border-radius:7px;display:block;margin:10px 0 12px;
+  border:1px solid rgba(255,255,255,.06)}
+.card-fig{width:100%;height:clamp(190px,24vw,300px);object-fit:cover;border-radius:8px;display:block;margin:12px 0 14px;
+  border:1px solid rgba(255,255,255,.06)}
+.fig-note{display:inline-block;margin-top:8px;font-size:12.5px;color:#7c92a6;letter-spacing:.02em}
+.film-tag{margin-top:12px}
+.chip{display:inline-flex;align-items:center;gap:6px;font-size:12px;letter-spacing:.06em;line-height:1.4;
+  color:#ffe6d9;background:rgba(6,11,18,.75);border:1px solid rgba(232,162,74,.45);
+  padding:5px 11px;border-radius:2px}
+.chip::before{content:"";width:5px;height:5px;border-radius:50%;background:var(--amber)}
+</style>
+</head>
+<body>
+
+<div class="sky" aria-hidden="true"></div>
+<div class="grid-bg" aria-hidden="true"></div>
+<canvas id="snow" aria-hidden="true"></canvas>
+<div class="prog" aria-hidden="true"><i id="progBar"></i></div>
+
+<div class="page">
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <p class="coord mono">
+      <span class="dot" aria-hidden="true"></span>
+      <span>47.18°N</span><span class="sep">/</span><span>119.94°E</span>
+      <span class="sep">—</span>
+      <span>内蒙古 · 兴安盟 · 阿尔山</span>
+    </p>
+
+    <p class="kicker" style="margin-top:18px"><b>冰雪大兴安 · 童话阿尔山</b><span class="sub">大学生研学体验官报名</span></p>
+
+    <h1>我想去阿尔山，<br>为一场<em>雪</em>。</h1>
+
+    <p class="lede">零下三四十度，有一条河不结冰。地热把水汽托到河面上，长年不散；天亮前是蓝调时刻，清晨有牛群涉水。<b>我想站到那里去，看雪落在一条不冻的河上。</b></p>
+
+    <div class="identity">
+      <img class="portrait" src="assets/portrait.jpg" width="700" height="1008" alt="成文聪的免冠证件照">
+      <div>
+        <strong>成文聪</strong>
+        <span>华南农业大学珠江学院 · 汉语言文学 · 本科三年级</span>
+      </div>
+    </div>
+
+    <ul class="tel">
+      <li><span class="k">年龄</span><p class="v">20 周岁</p></li>
+      <li><span class="k">专业</span><p class="v">汉语言文学</p></li>
+      <li><span class="k">普通话</span><p class="v">二级甲等</p></li>
+      <li><span class="k">急救</span><p class="v">红十字救护员证</p></li>
+    </ul>
+  </div>
+  <span class="big-num" aria-hidden="true">47°</span>
+</header>
+
+<main>
+
+<!-- 01 -->
+<section class="section" id="film">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-no" aria-hidden="true">01</span>
+      <div class="sec-title">
+        <h2>先拍一遍雪</h2>
+        <p class="sec-en mono">Concept film / AI generated</p>
+      </div>
+    </div>
+
+    <div class="player reveal">
+      <video id="concept" poster="assets/concept-poster.jpg" data-src="assets/concept.mp4"
+             width="1280" height="720" muted loop playsinline preload="none"
+             aria-label="AI 生成的概念短片：雾凇、不冻河、雪夜亮着灯的木屋"></video>
+      <button class="play" id="playBtn" type="button" aria-label="播放概念片">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+      </button>
+    </div>
+
+    <p class="film-tag reveal"><span class="chip">AI 概念片 · 未实地拍摄</span></p>
+
+    <div class="film-meta reveal d1">
+      <span>时长 15 秒 · 三段镜头 · 无声循环</span>
+      <span>画面由 <b>AI 生成</b>，非现场实拍</span>
+    </div>
+
+    <p class="film-note reveal d2">雾凇、不冻河、雪夜亮着灯的木屋。我还没到过阿尔山，先把想拍的东西做出来，看看它长什么样。<strong>到现场之后，这套拍法能不能立住，得靠实拍来验证。</strong></p>
+  </div>
+</section>
+
+<!-- 02 -->
+<section class="section" id="why">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-no" aria-hidden="true">02</span>
+      <div class="sec-title">
+        <h2>为什么是阿尔山</h2>
+        <p class="sec-en mono">Why here</p>
+      </div>
+    </div>
+
+    <div class="prose reveal">
+      <p>阿尔山在大兴安岭西南麓，北纬 47 度多。这里的冬天不是安静的：地热从河底涌上来，不冻河在零下三十几度还冒着白雾；雪落进温泉，是冰火交融的两件事。</p>
+      <p>我在广东长大，去过四十余座城市，最北只到过南京。不冻河、百里雾凇长廊、蓝房子——这些名字我在视频里看过很多回，画面很美，可总隔着一层屏幕。</p>
+      <p>这次想去把几件事看清楚：白狼镇岭点画廊的日出，雪村的灯一盏盏亮起来的那一刻，还有一段边关——到三角山哨所和国门，在国旗下宣誓，跟着战士巡一次边。</p>
+      <p class="pull">这一趟既是研学，也是一次远行。</p>
+    </div>
+  </div>
+</section>
+
+<!-- 03 -->
+<section class="section" id="places">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-no" aria-hidden="true">03</span>
+      <div class="sec-title">
+        <h2>六个坐标</h2>
+        <p class="sec-en mono">Locations / shot notes</p>
+      </div>
+    </div>
+    <p class="lead reveal">查完资料，我把想拍的地方列成六条。每条只写一句它是什么、一句为什么值得拍。<br><span class="fig-note">下图为按公开资料生成的 AI 示意图，不是现场实拍。</span></p>
+
+    <div class="places">
+      <article class="loc reveal">
+        <div class="loc-top"><span class="loc-id">01</span><span class="loc-type">河</span></div>
+        <img class="loc-fig" src="assets/place-01.jpg" width="1200" height="800" loading="lazy" decoding="async" alt="不冻河边晨雾与雪原，AI 示意图">
+        <h3>不冻河</h3>
+        <p class="desc">零下三四十度不封冻。地热让河面长年升腾白雾，清晨有牛群涉水，这是这条河最出名的画面。</p>
+        <p class="why"><span>为什么拍</span>一条河同时有「冻」和「不冻」，反差本身就是镜头。</p>
+      </article>
+
+      <article class="loc reveal d1">
+        <div class="loc-top"><span class="loc-id">02</span><span class="loc-type">林</span></div>
+        <img class="loc-fig" src="assets/place-02.jpg" width="1200" height="800" loading="lazy" decoding="async" alt="松枝上的雾凇特写，AI 示意图">
+        <h3>百里雾凇长廊</h3>
+        <p class="desc">白狼镇岭点画廊一带。日出时雾凇挂满枝桠，玉树琼花，光穿过去像碎钻。</p>
+        <p class="why"><span>为什么拍</span>逆光拍，枝条上的霜会亮成一条边，十分钟里颜色一直在变。</p>
+      </article>
+
+      <article class="loc reveal">
+        <div class="loc-top"><span class="loc-id">03</span><span class="loc-type">站</span></div>
+        <img class="loc-fig" src="assets/place-03.jpg" width="1200" height="800" loading="lazy" decoding="async" alt="雪中的橙黄墙小火车站，AI 示意图">
+        <h3>阿尔山火车站</h3>
+        <p class="desc">橙黄墙体配墨绿木筋，砖木结构的老站房，被称为全国最美的小火车站。</p>
+        <p class="why"><span>为什么拍</span>整片雪原里唯一一块暖色，站台一落雪就成画。</p>
+      </article>
+
+      <article class="loc loc--warm reveal d1">
+        <div class="loc-top"><span class="loc-id">04</span><span class="loc-type">村</span></div>
+        <img class="loc-fig" src="assets/place-04.jpg" width="1200" height="800" loading="lazy" decoding="async" alt="雪村木屋与红灯笼，AI 示意图">
+        <h3>雪村</h3>
+        <p class="desc">原木小屋顶着雪蘑菇，挂着红灯笼。入夜一盏盏暖灯亮起。</p>
+        <p class="why"><span>为什么拍</span>灯亮起的那一刻，「童话」两个字才有具体的样子。</p>
+      </article>
+
+      <article class="loc reveal">
+        <div class="loc-top"><span class="loc-id">05</span><span class="loc-type">屋</span></div>
+        <img class="loc-fig" src="assets/place-05.jpg" width="1200" height="800" loading="lazy" decoding="async" alt="雪原中孤立的蓝房子，AI 示意图">
+        <h3>蓝房子</h3>
+        <p class="desc">林区护林员的防火值守木屋，湖蓝色墙体，孤零零立在雪原里。</p>
+        <p class="why"><span>为什么拍</span>一整片白里放一块蓝，人在画里就有故事。</p>
+      </article>
+
+      <article class="loc reveal d1">
+        <div class="loc-top"><span class="loc-id">06</span><span class="loc-type">界</span></div>
+        <img class="loc-fig" src="assets/place-06.jpg" width="1200" height="800" loading="lazy" decoding="async" alt="雪原上的国门与界碑，AI 示意图">
+        <h3>三角山哨所与国门</h3>
+        <p class="desc">界碑、国旗，跟着战士巡一次边；在哨所里过一次主题团日。</p>
+        <p class="why"><span>为什么拍</span>界碑和手的特写比任何文案都硬。纪律一条：不该拍的不拍。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 04 -->
+<section class="section" id="plan">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-no" aria-hidden="true">04</span>
+      <div class="sec-title">
+        <h2>三条待拍的片子</h2>
+        <p class="sec-en mono">Three pieces / #童话阿尔山青春走边关</p>
+      </div>
+    </div>
+    <p class="lead reveal">按三天行程排，形态各不一样：一条求传播，一条求记录，一条把 AI 用进去。<br><span class="fig-note">配图为效果示意，非实拍素材。</span></p>
+
+    <article class="card reveal">
+      <span class="card-no">01</span>
+      <div>
+        <img class="card-fig" src="assets/place-01.jpg" width="1200" height="800" loading="lazy" decoding="async" alt="不冻河边落雪的示意画面">
+        <h3>《南方人第一次见雪》</h3>
+        <p class="spec"><span>竖屏短视频</span><span class="dot">·</span><span>45—60 秒</span><span class="dot">·</span><span>抖音</span><span class="tag">求传播</span></p>
+        <p class="beats">手套接住落雪<i>→</i>不冻河的水还在流<i>→</i>泼水成冰，收在黑底白字。</p>
+      </div>
+    </article>
+
+    <article class="card reveal">
+      <span class="card-no">02</span>
+      <div>
+        <img class="card-fig" src="assets/place-06.jpg" width="1200" height="800" loading="lazy" decoding="async" alt="国门与界碑的示意画面">
+        <h3>《跟着战士巡一次边》</h3>
+        <p class="spec"><span>9 图图文</span><span class="dot">·</span><span>抖音图文 / 小红书</span><span class="tag">求记录</span></p>
+        <p class="beats">天亮前集合<i>→</i>界碑与战士的手套<i>→</i>巡逻脚印<i>→</i>手放界碑，只记录不抒情。</p>
+      </div>
+    </article>
+
+    <article class="card reveal">
+      <span class="card-no">03</span>
+      <div>
+        <img class="card-fig" src="assets/place-02.jpg" width="1200" height="800" loading="lazy" decoding="async" alt="雾凇特写的示意画面">
+        <h3>《水还在流》</h3>
+        <p class="spec"><span>30 秒概念短片</span><span class="dot">·</span><span>实拍 + AI 补画面</span><span class="tag">求质感</span></p>
+        <p class="beats">雾凇特写（实拍）<i>→</i>雾凇生长（AI 补）<i>→</i>不冻河水汽<i>→</i>字幕「零下三十度，水还在流」。</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- 05 -->
+<section class="section" id="trail">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-no" aria-hidden="true">05</span>
+      <div class="sec-title">
+        <h2>走过的路</h2>
+        <p class="sec-en mono">Trails / 2020—2026</p>
+      </div>
+    </div>
+    <p class="lead reveal">以下六张为徒步途中实拍，按线路先后排。最冷的一次在云冰山，山顶的树全挂着冰碴。</p>
+
+    <div class="gallery">
+      <figure class="reveal"><img src="assets/trail-01.jpg" width="1080" height="1080" loading="lazy" decoding="async" alt="在香港麦理浩径破边洲观景台的木牌前留影"><figcaption>麦理浩径 · 破边洲</figcaption></figure>
+      <figure class="reveal d1"><img src="assets/trail-02.jpg" width="1400" height="1051" loading="lazy" decoding="async" alt="深圳东西涌海岸线，张开双臂面朝大海"><figcaption>深圳东西涌</figcaption></figure>
+      <figure class="reveal d2"><img src="assets/trail-03.jpg" width="1280" height="1706" loading="lazy" decoding="async" alt="永州云冰山山顶，冰封的界碑上写着一步跨两省"><figcaption>永州云冰山</figcaption></figure>
+      <figure class="reveal"><img src="assets/trail-04.jpg" width="1280" height="1280" loading="lazy" decoding="async" alt="反穿惠州大南山，草甸上的徒步队伍与远处的山脊"><figcaption>反穿惠州大南山</figcaption></figure>
+      <figure class="reveal d1"><img src="assets/trail-05.jpg" width="1280" height="1706" loading="lazy" decoding="async" alt="清远梅子坪的喀斯特山谷与盘山路"><figcaption>清远梅子坪</figcaption></figure>
+      <figure class="reveal d2"><img src="assets/trail-06.jpg" width="1400" height="1050" loading="lazy" decoding="async" alt="郴州金仙寨山脊，云影、风机与弯道警示牌"><figcaption>郴州金仙寨</figcaption></figure>
+    </div>
+
+    <div class="routes reveal">
+      <div><b>Long trail / coast / mountain</b><span>香港麦理浩径精华线 · 深圳东西涌 · 永州云冰山 · 反穿惠州大南山 · 清远梅子坪 · 郴州金仙寨 · 温州雁荡山 · 舟山普陀山</span></div>
+      <div><b>Daily training</b><span>广州白云山 · 广州鸡枕山 · 惠州高榜山</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 06 -->
+<section class="section" id="lab">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-no" aria-hidden="true">06</span>
+      <div class="sec-title">
+        <h2>雪村的一条巷子</h2>
+        <p class="sec-en mono">Perspective study / 阿尔山 · 雪村</p>
+      </div>
+    </div>
+
+    <div class="player reveal">
+      <video id="village" poster="assets/village-poster.jpg" src="assets/village-loop.mp4"
+             width="1280" height="720" muted loop playsinline preload="none"
+             aria-label="AI 渲染的雪村小巷循环动画"></video>
+    </div>
+
+    <p class="film-tag reveal"><span class="chip">AI 生成 · 未实地拍摄</span></p>
+
+    <div class="film-meta reveal d1">
+      <span>时长 10 秒 · 无缝循环</span>
+      <span>按公开资料搭的 3D 场景，<b>不是实拍</b></span>
+    </div>
+
+    <p class="film-note reveal d2">雪村是原木小屋沿着一条巷子排开，檐下挂红灯笼，屋顶压着雪蘑菇——这个结构正好能用长焦做透视错觉：整条巷子先被压成一张平面插图，镜头拉宽的同时往前推，空间才打开。我还没到过，先按公开资料把它搭出来。</p>
+  </div>
+</section>
+
+<!-- 07 -->
+<section class="section" id="data">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-no" aria-hidden="true">07</span>
+      <div class="sec-title">
+        <h2>账号与数据</h2>
+        <p class="sec-en mono">Douyin / 21360166043</p>
+      </div>
+    </div>
+    <p class="lead reveal">抖音「吃晚餐先生」。内容方向：AI 视觉创作、城市影像、日常生活。</p>
+
+    <div class="stats reveal" id="stats">
+      <div class="stat"><b><span class="v" data-to="71">0</span><s>条</s></b><span>作品总数</span></div>
+      <div class="stat"><b><span class="v" data-to="50">0</span><s>万</s></b><span>累计播放</span></div>
+      <div class="stat"><b><span class="v" data-to="12.9" data-dec="1">0</span><s>万</s></b><span>单条最高</span></div>
+      <div class="stat"><b><span class="v" data-to="40">0</span><s>座</s></b><span>足迹城市</span></div>
+    </div>
+
+    <figure class="shot reveal d1">
+      <img src="assets/douyin-strip.jpg"
+           srcset="assets/douyin-crop.jpg 472w, assets/douyin-strip.jpg 900w"
+           sizes="(max-width:619px) 90vw, 760px"
+           width="900" height="284" loading="lazy" decoding="async"
+           alt="抖音作品列表截图：共 71 条作品，置顶两条播放量分别为 9.4 万与 12.9 万">
+      <figcaption>Works · 置顶两条 9.4 万 / 12.9 万播放 · 截图 2026.12</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- 07 -->
+<section class="section" id="contact">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-no" aria-hidden="true">08</span>
+      <div class="sec-title">
+        <h2>联系</h2>
+        <p class="sec-en mono">四种方式</p>
+      </div>
+    </div>
+    <ul class="contact reveal">
+      <li><span class="k">邮箱</span><a href="mailto:gp0060819@163.com">gp0060819@163.com</a></li>
+      <li><span class="k">微信</span><span>ACx330echo</span></li>
+      <li><span class="k">抖音</span><span>吃晚餐先生 · 21360166043</span></li>
+      <li><span class="k">行程</span><span>1 月 17 日抵京，18—20 日全程参加</span></li>
+    </ul>
+    <p class="privacy reveal">公开页面，不列手机号与证件影印件；身份信息与证书原件见报名材料 PDF。</p>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="row">
+      <p><b>本页为报名材料的线上版</b>，完整材料（基本信息 · 自述 · 能力佐证 · 身体情况 · 行程）见 PDF 附件。</p>
+      <p>成文聪 · 2026 年 12 月 · <a href="#top">回到顶部 ↑</a></p>
+    </div>
+  </div>
+</footer>
+
+</div><!-- /page -->
+
+<script>
+(function(){
+  "use strict";
+  var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  /* 1. reveal on scroll (once) */
+  var items = [].slice.call(document.querySelectorAll(".reveal"));
+  if(!("IntersectionObserver" in window) || reduce){
+    items.forEach(function(el){ el.classList.add("in"); });
+  } else {
+    var ro = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(e.isIntersecting){ e.target.classList.add("in"); ro.unobserve(e.target); }
+      });
+    }, {rootMargin:"0px 0px -8% 0px", threshold:0.08});
+    items.forEach(function(el){ ro.observe(el); });
+  }
+
+  /* 2. stat count-up (once) */
+  var statsBox = document.getElementById("stats");
+  function runCount(){
+    [].slice.call(statsBox.querySelectorAll(".v")).forEach(function(el){
+      var to = parseFloat(el.getAttribute("data-to"));
+      var dec = +(el.getAttribute("data-dec") || 0);
+      if(reduce){ el.textContent = to.toFixed(dec); return; }
+      var dur = 1100, start = null;
+      function step(ts){
+        if(start === null) start = ts;
+        var p = Math.min(1, (ts - start) / dur);
+        var e = 1 - Math.pow(1 - p, 3);
+        el.textContent = (to * e).toFixed(dec);
+        if(p < 1) requestAnimationFrame(step);
+      }
+      requestAnimationFrame(step);
+    });
+  }
+  if(statsBox){
+    if(!("IntersectionObserver" in window)){ runCount(); }
+    else {
+      var so = new IntersectionObserver(function(entries){
+        entries.forEach(function(e){ if(e.isIntersecting){ runCount(); so.disconnect(); } });
+      }, {threshold:0.35});
+      so.observe(statsBox);
+    }
+  }
+
+  /* 3. concept film: load + play only in view */
+  var v = document.getElementById("concept");
+  var btn = document.getElementById("playBtn");
+  var userPaused = false;
+
+  function paintBtn(){
+    btn.innerHTML = v.paused
+      ? '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>'
+      : '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h4v14H7zm6 0h4v14h-4z"/></svg>';
+    btn.setAttribute("aria-label", v.paused ? "播放概念片" : "暂停概念片");
+  }
+  function playFilm(){
+    if(!v.getAttribute("src")){ v.src = v.getAttribute("data-src"); v.load(); }
+    var p = v.play(); if(p && p.catch) p.catch(function(){});
+  }
+
+  if(v && btn){
+    btn.addEventListener("click", function(){
+      if(v.paused){ userPaused = false; playFilm(); }
+      else { userPaused = true; v.pause(); }
+    });
+    v.addEventListener("play", paintBtn);
+    v.addEventListener("pause", paintBtn);
+    v.addEventListener("loadeddata", paintBtn);
+    paintBtn();
+
+    if("IntersectionObserver" in window && !reduce){
+      new IntersectionObserver(function(entries){
+        entries.forEach(function(e){
+          if(e.isIntersecting){ if(v.paused && !userPaused) playFilm(); }
+          else if(!v.paused){ v.pause(); }
+        });
+      }, {threshold:0.35}).observe(v);
+    }
+  }
+
+  /* 4. reading progress */
+  var bar = document.getElementById("progBar");
+  var queued = false;
+  function updBar(){
+    var h = document.documentElement.scrollHeight - window.innerHeight;
+    var p = h > 0 ? window.scrollY / h : 0;
+    bar.style.transform = "scaleX(" + (p < 0 ? 0 : p > 1 ? 1 : p).toFixed(4) + ")";
+    queued = false;
+  }
+  window.addEventListener("scroll", function(){
+    if(!queued){ queued = true; requestAnimationFrame(updBar); }
+  }, {passive:true});
+  window.addEventListener("resize", function(){
+    if(!queued){ queued = true; requestAnimationFrame(updBar); }
+  }, {passive:true});
+  updBar();
+
+  /* 5. snow */
+  var cv = document.getElementById("snow");
+  if(cv && !reduce){
+    var ctx = cv.getContext("2d");
+    var flakes = [], W = 0, H = 0, dpr = 1, raf = null;
+
+    function size(){
+      dpr = Math.min(2, window.devicePixelRatio || 1);
+      W = window.innerWidth; H = window.innerHeight;
+      cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr);
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      var n = Math.min(80, Math.max(28, Math.round(W / 13)));
+      if(flakes.length > n) flakes.length = n;
+      while(flakes.length < n){
+        flakes.push({
+          x: Math.random() * W, y: Math.random() * H,
+          r: 0.6 + Math.random() * 1.5,
+          vy: 0.18 + Math.random() * 0.55,
+          vx: (Math.random() - 0.5) * 0.25,
+          a: 0.14 + Math.random() * 0.3,
+          ph: Math.random() * Math.PI * 2
+        });
+      }
+    }
+
+    function frame(){
+      ctx.clearRect(0, 0, W, H);
+      for(var i = 0; i < flakes.length; i++){
+        var f = flakes[i];
+        f.y += f.vy;
+        f.x += f.vx + Math.sin(f.ph + f.y * 0.01) * 0.22;
+        if(f.y > H + 4){ f.y = -4; f.x = Math.random() * W; }
+        if(f.x > W + 4) f.x = -4;
+        if(f.x < -4) f.x = W + 4;
+        ctx.beginPath();
+        ctx.arc(f.x, f.y, f.r, 0, 6.2832);
+        ctx.fillStyle = "rgba(226,242,252," + f.a + ")";
+        ctx.fill();
+      }
+      raf = requestAnimationFrame(frame);
+    }
+    function start(){ if(raf === null) raf = requestAnimationFrame(frame); }
+    function stop(){ if(raf !== null){ cancelAnimationFrame(raf); raf = null; } }
+
+    size(); start();
+
+    var rt;
+    window.addEventListener("resize", function(){
+      clearTimeout(rt); rt = setTimeout(function(){ size(); ctx.clearRect(0, 0, W, H); }, 200);
+    });
+    window.addEventListener("blur", stop);
+    window.addEventListener("focus", start);
+    document.addEventListener("visibilitychange", function(){
+      if(document.hidden) stop(); else start();
+    });
+  }
+
+  /* 6. image fallback: ../assets -> ./assets */
+  [].slice.call(document.images).forEach(function(img){
+    img.addEventListener("error", function(){
+      var src = img.getAttribute("src") || "";
+      if(src.indexOf("assets/") !== 0) return;
+      var name = src.split("/").pop();
+      img.removeAttribute("srcset");
+      img.src = "assets/" + name;
+    });
+  });
+})();
+</script>
+
+<script>
+(() => {
+  const v = document.getElementById("village"); if (!v) return;
+  const io = new IntersectionObserver((es) => {
+    es.forEach((e) => { if (e.isIntersecting) { v.play().catch(() => {}); } else { v.pause(); } });
+  }, { threshold: .35 });
+  io.observe(v);
+})();
+</script>
+</body>
+</html>
