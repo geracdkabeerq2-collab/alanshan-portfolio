@@ -1,6 +1,6 @@
 # 成文聪 · 阿尔山研学体验官 线上作品集
 
-**线上地址**：https://geracdkabeerq2-collab.github.io/alanshan-portfolio/
+**线上地址**：https://alanshan-portfolio.app.workbuddy.host/?sharecode=NIWO6WZLAM
 
 一个单页静态站点，无依赖、无构建，直接打开 `index.html` 即可看。
 
@@ -25,23 +25,11 @@ web/
     └── footprint.jpg # 足迹地图（暂未在页面中使用，留作备用）
 ```
 
-## 部署到 GitHub Pages
+## 部署现状
 
-1. 在 GitHub 新建仓库，名字随意，例如 `alanshan`，可见性选 **Public**。
-2. 把 `web` 文件夹里的**全部内容**（不是 web 文件夹本身）上传到仓库根目录：
-   网页界面拖拽上传即可，或命令行：
-   ```bash
-   cd web
-   git init
-   git add .
-   git commit -m "portfolio"
-   git branch -M main
-   git remote add origin https://github.com/<你的用户名>/alanshan.git
-   git push -u origin main
-   ```
-3. 仓库 **Settings → Pages** → Source 选 `Deploy from a branch` → Branch 选 `main` / `root` → Save。
-   等 1—2 分钟，地址形如：
-   `https://<你的用户名>.github.io/alanshan/`
+- **正式地址**：WorkBuddy 托管（内置发布），带 sharecode，资源请求需要带上它
+- GitHub 仓库 `alanshan-portfolio` 已转为**私有**，Pages 随之关闭，`geracdkabeerq2-collab.github.io/alanshan-portfolio` 不再可访问
+- 本地 `web/` 仍是完整源码，换任何静态托管都能直接传
 
 ## 部署之后
 
